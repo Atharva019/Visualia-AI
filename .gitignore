@@ -30,6 +30,7 @@ videos/
 images/
 output/
 test_sync_output/
+*.mp4
 prompts/ 
 tests/
 
