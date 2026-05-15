@@ -1,0 +1,17 @@
+{
+  "name": "visualia-remotion",
+  "version": "1.0.0",
+  "description": "Remotion-based educational video compositions for Visualia",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render MainComposition out/video.mp4",
+    "preview": "npx remotion preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0",
+    "@remotion/cli": "^4.0.0"
+  },
+  "devDependencies": {}
+}
